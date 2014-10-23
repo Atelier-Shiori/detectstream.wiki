@@ -6,10 +6,12 @@ Detectstream is a command line program utility for OS X that takes all the URLs 
 * Lastly, the final array is put into a dictionary with a key called "result" and is outputted in JSON. If there is no windows or match, the output for result will come out as null.
 
 Here are the example of the outputs when I finish the program
-{"result":[{"title":"Shirobako","episode":"1","season":"0","site":"Crunchyroll","browser":"Safari"}]}
+
+`{"result":[{"title":"Shirobako","episode":"1","season":"0","site":"Crunchyroll","browser":"Safari"}]}`
 
 This will be the output when there is no match:
-{"result":null}
+
+`{"result":null}`
 
 #Is my browser supported?
 
