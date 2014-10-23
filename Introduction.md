@@ -1,0 +1,8 @@
+#What is detectstream
+Detectstream is a command line program utility for OS X that takes all the URLs and titles from open windows and tabs and detect Anime being stream on legal streaming sites and spit out the series title and episode. It works like this:
+* Check to see if Safari or Chrome is open. If there are any open windows and tabs, it will take the title and URL and put it in a dictionary, which in turn goes into an array called pages.
+* The Pages array is then check by a first round of regular expressions to see if the URL is a streaming site. IF there is a match, that dictionary entry will go to the matches array. If not, the entry is ignored.
+* Next, it goes through another round of regular expressions, but this time it's specific to a specific streaming site. Each streaming site will have a separate set of patterns. If the information is valid, it will be put in the final array.
+* Lastly, the final array is put into a dictionary with a key called "result" and is outputted in JSON. If there is no windows or match, the output for result will come out as null.
+#Is my browser supported?
+As long it has Applescript capabilities and you can see the information for the tab and window, then yes. 
