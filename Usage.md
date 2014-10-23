@@ -3,7 +3,7 @@
 
 `task = [[NSTask alloc] init];`
 
-`[task setLaunchPath: @"/usr/bin/streamdetection"];`
+`[task setLaunchPath: @"/usr/bin/detectstream"];`
  
 `NSPipe *pipe;`
 
