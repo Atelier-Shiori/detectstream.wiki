@@ -5,9 +5,9 @@ Detectstream is a command line program utility for OS X that takes all the URLs 
 * Next, it goes through another round of regular expressions, but this time it's specific to a specific streaming site. Each streaming site will have a separate set of patterns. If the information is valid, it will be put in the final array.
 * Lastly, the final array is put into a dictionary with a key called "result" and is outputted in JSON. If there is no windows or match, the output for result will come out as null.
 
-Here are the example of the outputs when I finish the program
+Here are the example of the outputs from the currently working program:
 
-`{"result":[{"title":"Shirobako","episode":"1","season":"0","site":"Crunchyroll","browser":"Safari"}]}`
+`{"result":[{"browser":"Safari","title":"Sword Art Online II","season":0,"site":"daisuki","episode":1}]}`
 
 This will be the output when there is no match:
 
