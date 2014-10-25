@@ -12,6 +12,9 @@ Here are the example of the outputs from the currently working program:
 This will be the output when there is no match:
 
 `{"result":null}`
+#What Sites do you Support?
+
+We currently Support Crunchyroll and Daisuki.
 
 #Is my browser supported?
 
