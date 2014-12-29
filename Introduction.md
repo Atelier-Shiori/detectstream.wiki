@@ -14,7 +14,7 @@ This will be the output when there is no match:
 `{"result":null}`
 #What Sites do you Support?
 
-We currently Support Crunchyroll and Daisuki.
+We currently support Crunchyroll, Daisuki, Viz, AnimeNewsNetwork and AnimeLab.
 
 #Is my browser supported?
 
