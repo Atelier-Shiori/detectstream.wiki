@@ -13,8 +13,10 @@ This will be the output when there is no match:
 
 `{"result":null}`
 #What Sites do you Support?
+**Supported Browsers:** Safari, Webkit, Omniweb, Chrome
 
-We currently support Crunchyroll, Daisuki, Viz, AnimeNewsNetwork and AnimeLab in Chrome and Safari. Sites that require DOM scraping will only work in Safari since Chrome does not provide access to the page's source code via Applescript. Sites that require Safari is Netflix.
+Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz
+Sites work only in Safari, Webkit and Omniweb: Netflix
 
 #Is my browser supported?
 
