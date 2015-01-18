@@ -15,8 +15,8 @@ This will be the output when there is no match:
 #What Sites do you Support?
 **Supported Browsers:** Safari, Webkit, Omniweb, Chrome
 
-Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz
-Sites work only in Safari, Webkit and Omniweb: Netflix
+* Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz
+* Sites work only in Safari, Webkit and Omniweb: Netflix
 
 #Is my browser supported?
 
