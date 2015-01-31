@@ -24,3 +24,6 @@ As long it has Applescript capabilities and you can see the information for the 
 
 # Can this be ported to Snow Leopard?
 Yes, but you would need to use a different regular expressions class since NSRegularExpressions only exist in Lion or later.
+
+#May I use the regular expressions from this program?
+Yes, but your resulting program must be open source. GPL or similar license.
