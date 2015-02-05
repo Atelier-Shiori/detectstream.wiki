@@ -15,8 +15,10 @@ This will be the output when there is no match:
 #What Sites do you Support?
 **Supported Browsers:** Safari, Webkit, Omniweb and Google Chrome
 
-* Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz
+* Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz and Plex Media Server
 * Sites work only in Safari, Webkit and Omniweb: Netflix
+
+Note that detectstream is only meant for legal streaming sites. Plex is an exception since it's mostly used for personal use and some people might use it for centralized streaming.
 
 #Is my browser supported?
 
