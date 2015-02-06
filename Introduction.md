@@ -22,7 +22,7 @@ Note that detectstream is only meant for legal streaming sites. Plex is an excep
 
 #Is my browser supported?
 
-As long it has Applescript capabilities and you can see the information for the tab and window, then yes. From my knowledge, Omniweb also have Applescript support along with Chromium (open source version of Chrome). However, Firefox and Opera does not have Applescript support or it's lacking and will not be supported.
+As long it has Applescript capabilities and you can see the information for the tab and window, then yes.
 
 Fluid (Site specific browser) will not be supported since I couldn't get scripting bridge working and that it generates a new bundle identifier when you create a new site specific browser. iCab is also not supported since the Applescript support it comes with does not provide easy access to title and URL. Firefox and Opera does not have Applescript support at all.
 
