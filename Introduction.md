@@ -4,6 +4,8 @@ Detectstream is a command line program utility for OS X that takes all the URLs 
 * Next, it goes through another round of regular expressions, but this time it's specific to a specific streaming site. Each streaming site will have a separate set of patterns. If the information is valid, it will be put in the final array. For site that requires scraping, it will find the information necessary by using regular expressions, parse it and add it to the final array.
 * Lastly, the final array is put into a dictionary with a key called "result" and is outputted in JSON. If there is no windows or match, the output for result will come out as null.
 
+Note: For Netflix, it will use scraping with regular expressions to first get the episode ID (unique identifier that denotes an episode with the meta data) or in the URL. Then it will scrape for the JSON data encoded in Base64, decode it and then use that data to get the correct episode number. Season is determined by the enumeration integer.
+
 Here are the example of the outputs from the currently working program with the browser watching an episode of Kill la Kill Episode 1 in Safari:
 
 `{"result":[{"browser":"Safari","title":"Kill la Kill","season":1,"site":"netflix","episode":1}]}`
