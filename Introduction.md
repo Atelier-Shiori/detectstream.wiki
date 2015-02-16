@@ -28,6 +28,10 @@ As long it has Applescript capabilities and you can see the information for the 
 
 Fluid (Site specific browser) will not be supported since I couldn't get scripting bridge working and that it generates a new bundle identifier when you create a new site specific browser. iCab is also not supported since the Applescript support it comes with does not provide easy access to title and URL. Firefox and Opera does not have Applescript support at all.
 
+#What streaming sites I can't support?
+* Any Illegal Streaming Sites
+* Animax UK - Does not provide episode number for all their titles when there is an episode title
+
 # Can this be ported to Snow Leopard?
 Yes, but you would need to use a different regular expressions class since NSRegularExpressions only exist in Lion or later.
 
