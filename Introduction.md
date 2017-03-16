@@ -1,4 +1,4 @@
-#What is detectstream
+# What is detectstream
 Detectstream is a command line program utility for OS X that takes all the URLs and titles from open windows and tabs and detect Anime being stream on legal streaming sites and spit out the series title and episode. It works like this:
 * Check to see if Safari, Webkit, Omniweb, Roccat Browser or Chrome is open. If there are any open windows and tabs, it will take the title and URL. Using regular expressions, it will check if it's a streaming site. If so, it's added to a temporary array. If not, it's ignored.
 * Next, it goes through another round of regular expressions, but this time it's specific to a specific streaming site. Each streaming site will have a separate set of patterns. If the information is valid, it will be put in the final array. For site that requires scraping, it will find the information necessary by using regular expressions, parse it and add it to the final array.
@@ -28,12 +28,12 @@ As long it has Applescript capabilities and you can see the information for the 
 
 Fluid (Site specific browser) will not be supported since I couldn't get scripting bridge working and that it generates a new bundle identifier when you create a new site specific browser. iCab is also not supported since the Applescript support it comes with does not provide easy access to title and URL. Firefox and Opera does not have Applescript support at all.
 
-#What streaming sites I can't support?
+# What streaming sites I can't support?
 * Any Illegal Streaming Sites
 * Animax UK - Does not provide episode number for all their titles when there is an episode title
 
 # Can this be ported to Snow Leopard?
 Yes, but you would need to use a different regular expressions class since NSRegularExpressions only exist in Lion or later.
 
-#May I use the regular expressions from this program?
+# May I use the regular expressions from this program?
 Yes, but your resulting program must be open source. GPL or similar license.
