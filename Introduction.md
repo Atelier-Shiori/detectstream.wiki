@@ -17,14 +17,15 @@ This will be the output when there is no match:
 #What Sites do you Support?
 **Supported Browsers:** Safari, Safari Technology Preview, Webkit, Omniweb, Roccat Browser and Google Chrome
 
-* Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz, Wakanim, and Plex Media Server
-* Sites work on all supported browsers EXCEPT Chrome: Netflix and Funimation
+* Sites work on all supported browsers: Crunchyroll, Daisuki, AnimeNewsNetwork, AnimeLab, Viz, Wakanim, Plex Media Server, Netflix and Funimation
+* Sites work only in Chrome and Safari: Viewster
+
 
 Note that detectstream is only meant for legal streaming sites. Plex is an exception since it's mostly used for personal use and some people might use it for centralized streaming.
 
 #Is my browser supported?
 
-As long it has Applescript capabilities and you can see the information for the tab and window, then yes.
+As long it has Applescript capabilities and you can see the information for the tab and window or execute javascript, then yes.
 
 Fluid (Site specific browser) will not be supported since I couldn't get scripting bridge working and that it generates a new bundle identifier when you create a new site specific browser. iCab is also not supported since the Applescript support it comes with does not provide easy access to title and URL. Firefox and Opera does not have Applescript support at all.
 
@@ -36,4 +37,4 @@ Fluid (Site specific browser) will not be supported since I couldn't get scripti
 Yes, but you would need to use a different regular expressions class since NSRegularExpressions only exist in Lion or later.
 
 # May I use the regular expressions from this program?
-Yes, but your resulting program must be open source. GPL or similar license.
+Yes, but your resulting program must be open source. GPL or similar license. For use in closed source applications without releasing source code for detect stream, a [paid license is required](https://software.ateliershiori.moe/product/detectstream-license/), but you are not bound to GPL, unless you distribute the source code.
