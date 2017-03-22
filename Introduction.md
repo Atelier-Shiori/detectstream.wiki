@@ -23,7 +23,7 @@ This will be the output when there is no match:
 
 Note that detectstream is only meant for legal streaming sites. Plex is an exception since it's mostly used for personal use and some people might use it for centralized streaming.
 
-#Is my browser supported?
+# Is my browser supported?
 
 As long it has Applescript capabilities and you can see the information for the tab and window or execute javascript, then yes.
 
