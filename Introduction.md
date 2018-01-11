@@ -19,7 +19,7 @@ This will be the output when there is no match:
 
 `{"result":null}`
 
-#What Sites do you Support?
+# What Sites do you Support?
 detectstream currently supports these sites:
 ## Anime
 Safari, Webkit, Chrome, Roccat Browser and Omniweb: Crunchyroll, AnimeNewsNetwork, AnimeLab, Viz Neon Valley, Viewster, Wakanim, Funimation, Netflix, Hidive, VRV,  and Plex.tv Media Server (locally and on the web).
