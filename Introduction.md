@@ -8,7 +8,10 @@ Note: For Netflix, it will use scraping with regular expressions to first get th
 
 Here are the example of the outputs from the currently working program with the browser watching an episode of Kill la Kill Episode 1 in Safari:
 
-`{"result":[{"browser":"Safari","title":"Kill la Kill","season":1,"site":"netflix","episode":1}]}`
+`{"result":[{"browser":"Safari","title":"Kill la Kill","season":1,"site":"netflix","episode":1, "type":"anime}]}`
+
+For Manga, it will look like this:
+`{"result":[{"browser":"Safari","title":"Tales of Wedding Rings","chapter":34,"site":"crunchyroll","type":"manga"}]}`
 
 This will be the output when there is no match:
 
